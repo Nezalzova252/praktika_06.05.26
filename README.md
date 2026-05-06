@@ -1,0 +1,22 @@
+<img width="262" height="402" alt="Снимок экрана 2026-05-06 120630" src="https://github.com/user-attachments/assets/7db0bfc4-890e-45f1-955e-5c5b07e13fbd" />
+<img width="343" height="398" alt="Снимок экрана 2026-05-06 120331" src="https://github.com/user-attachments/assets/39b66270-4151-4789-aad3-41c9c79598b2" />
+<img width="1097" height="307" alt="Снимок экрана 2026-05-06 120326" src="https://github.com/user-attachments/assets/04908a56-7a46-4a0a-9d90-a07ad62cb3f5" />
+<img width="366" height="387" alt="Снимок экрана 2026-05-06 120106" src="https://github.com/user-attachments/assets/3bdb67b5-207b-4a96-9a2c-56c819ebba45" />
+<img width="297" height="285" alt="Снимок экрана 2026-05-06 115832" src="https://github.com/user-attachments/assets/f8fa6d42-6071-4425-911b-a3c9f2daef7d" />
+<img width="385" height="622" alt="Снимок экрана 2026-05-06 115827" src="https://github.com/user-attachments/assets/12ca3798-1dc3-45eb-b58d-9a3e40c7e10a" />
+<img width="285" height="323" alt="Снимок экрана 2026-05-06 115052" src="https://github.com/user-attachments/assets/e6638dd5-9929-4795-a721-fa9ed0c26d39" />
+<img width="370" height="276" alt="Снимок экрана 2026-05-06 114950" src="https://github.com/user-attachments/assets/928252cc-f2cd-4e9e-b418-2063bec4be31" />
+<img width="830" height="761" alt="Снимок экрана 2026-05-06 114735" src="https://github.com/user-attachments/assets/5bc9dd04-cd71-4330-b6e8-d9ac398566ee" />
+<img width="323" height="225" alt="Снимок экрана 2026-05-06 114729" src="https://github.com/user-attachments/assets/5bdeb349-4ad8-4efd-b044-288c577f07f4" />
+<img width="642" height="433" alt="Снимок экрана 2026-05-06 105625" src="https://github.com/user-attachments/assets/940a4ef3-1837-4679-b684-a87fde594434" />
+<img width="763" height="485" alt="Снимок экрана 2026-05-06 105619" src="https://github.com/user-attachments/assets/ce62edbd-5637-402d-bf79-9765f848d9ab" />
+<img width="325" height="308" alt="Снимок экрана 2026-05-06 104852" src="https://github.com/user-attachments/assets/e0387786-532e-4547-a396-6945dda3d123" />
+<img width="662" height="720" alt="Снимок экрана 2026-05-06 104847" src="https://github.com/user-attachments/assets/39809ba0-2664-4d24-b1f3-c1eadc46c52b" />
+<img width="349" height="182" alt="Снимок экрана 2026-05-06 104432" src="https://github.com/user-attachments/assets/3b5fcad4-aedf-4f9c-b238-68c000e79588" />
+<img width="658" height="283" alt="Снимок экрана 2026-05-06 104425" src="https://github.com/user-attachments/assets/9896f785-eb35-46fa-9e6f-91692273a184" />
+<img width="522" height="516" alt="Снимок экрана 2026-05-06 104012" src="https://github.com/user-attachments/assets/08e0324b-a56b-4437-b49e-a2c50e344809" />
+<img width="461" height="180" alt="Снимок экрана 2026-05-06 103604" src="https://github.com/user-attachments/assets/41f8dc3f-49bf-4763-9c42-703b6a223e62" />
+<img width="672" height="641" alt="Снимок экрана 2026-05-06 103557" src="https://github.com/user-attachments/assets/5471e5e5-abb3-4074-9300-4d92abf30879" />
+<img width="488" height="169" alt="Снимок экрана 2026-05-06 103142" src="https://github.com/user-attachments/assets/040e7774-8f11-47e4-838d-f3b0b36ac44a" />
+<img width="743" height="339" alt="Снимок экрана 2026-05-06 103122" src="https://github.com/user-attachments/assets/3789bc12-7fba-458a-a383-1abbc0332c06" />
+# exeoeod
